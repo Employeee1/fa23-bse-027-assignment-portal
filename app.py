@@ -52,7 +52,7 @@ def index():
             error = "Submission URL is required."
 
         # URL validation
-        elif not submission_url:  # DEFECT: URL format is no longer checked
+        elif not valid_url(submission_url):
             error = "Please enter a valid http/https URL."
 
         else:
